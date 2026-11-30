@@ -34,8 +34,7 @@ Android のアプリ利用ログを分析して、「使いすぎの日」を事
 | 1 | `step1_prep.py` | ログの整形（UTC→JST、4時区切り、ロック解除の統合） |
 | 2 | `step2_classify.py` | アプリをカテゴリ分け |
 | 3 | `step3_trend.py` | 全体の傾向（時間帯・曜日・アプリ別） |
-| 4〜6 | `step4_hypotheses.py` `step5_h4.py` `step6_app_bias.py` | 仮説 H1〜H5 の検証 |
-| 4〜6 まとめ | `step456_hypotheses_all.py` | 上の3つを1ファイルにまとめたもの |
+| 4〜6 | `step456_hypotheses_all.py` | 仮説 H1〜H5 の検証（1ファイルにまとめてある） |
 | 7 | `step7_zeta_threshold.py` | 特定アプリ（zeta）の累積時間で見たときの基準 |
 | 8 | `step8_zencho_eval.py` | 警報の候補を評価 |
 | 9 | `step9_zencho_decision.py` | 警報の条件を決めるまでの過程を1本で再現 |
