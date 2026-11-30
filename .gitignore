@@ -218,3 +218,12 @@ marimo/_lsp/
 __marimo__/
 
 line-bot-sdk-layer
+# --- analysis/ (スマホ利用分析): 個人データを公開しない ---
+analysis/data/raw/
+analysis/output/
+analysis/**/*aw-bucket*export*.json
+!analysis/data/sample/*.json
+analysis/**/events_*.csv
+analysis/**/unlock_*.csv
+analysis/**/result_*.csv
+analysis/src/category_map_private.py
