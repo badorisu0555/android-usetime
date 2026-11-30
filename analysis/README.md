@@ -34,10 +34,9 @@ Android のアプリ利用ログを分析して、「使いすぎの日」を事
 | 1 | `step1_prep.py` | ログの整形（UTC→JST、4時区切り、ロック解除の統合） |
 | 2 | `step2_classify.py` | アプリをカテゴリ分け |
 | 3 | `step3_trend.py` | 全体の傾向（時間帯・曜日・アプリ別） |
-| 4〜6 | `step456_hypotheses_all.py` | 仮説 H1〜H5 の検証（1ファイルにまとめてある） |
-| 7 | `step7_zeta_threshold.py` | 特定アプリ（zeta）の累積時間で見たときの基準 |
-| 8 | `step8_zencho_eval.py` | 警報の候補を評価 |
-| 9 | `step9_zencho_decision.py` | 警報の条件を決めるまでの過程を1本で再現 |
+| 4 | `step4_hypotheses.py` | 仮説 H1〜H5 の検証 |
+| 5 | `step5_zencho_eval.py` | 警報の候補（時刻ごとの累計・zetaだけの累計・連続利用）を評価 |
+| 6 | `step6_zencho_decision.py` | 警報の条件を決めるまでの過程を1本で再現 |
 
 各ステップは単体で読めるように、同じ処理が別ファイルに重複していることがあります。
 
@@ -104,7 +103,7 @@ AW_DATA_DIR=data/raw bash run_all.sh
 
 ```
 analysis/
-├─ src/            分析コード（step1〜9）とダミーデータ生成
+├─ src/            分析コード（step1〜6）とダミーデータ生成
 ├─ data/sample/    ダミーデータ
 ├─ results/        実データでのサマリー出力（テキストのみ）
 ├─ run_all.sh      全ステップを順に実行
